@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" width="816" height="46" viewBox="0 0 816 46">
+  <style>
+    text { font: 19px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #f4decd; }
+    .label { fill: #ef934d; font-weight: bold; }
+    .cat text { white-space: pre; font-size: 18px; font-weight: bold; fill: #ef934d; }
+  </style>
+  <rect width="100%" height="100%" fill="#0f0f0f"/>
+  <g class="cat" transform="translate(32 0)" xml:space="preserve">
+    <text x="0" y="17">       : _   '  \</text>
+    <text x="0" y="40">       ; *` _.   `*-._</text>
+  </g>
+  <g transform="translate(450 0)">
+    <text y="29"><tspan class="label">editor</tspan><tspan x="126">vis</tspan></text>
+    <path d="M126 34h34 M171 27l10-10m-9 0h9v9" stroke="#f4decd" stroke-width="1.5" fill="none"/>
+  </g>
+</svg>

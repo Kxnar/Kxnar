@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" width="400" height="436" viewBox="0 0 400 436">
+  <style>
+    text { font: 19px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #f4decd; }
+    .label { fill: #ef934d; font-weight: bold; }
+    .cat text { white-space: pre; font-size: 18px; font-weight: bold; fill: #ef934d; }
+    .muted { fill: #d9cdb5; }
+  </style>
+  <rect width="100%" height="100%" fill="#0f0f0f"/>
+  <g class="cat" transform="translate(27 0)" xml:space="preserve">
+    <text x="0" y="38">       _</text>
+    <text x="0" y="59">       \`*-.</text>
+    <text x="0" y="80">        )  _`-.</text>
+    <text x="0" y="101">       .  : `. .</text>
+    <text x="0" y="122">       : _   '  \</text>
+    <text x="0" y="143">       ; *` _.   `*-._</text>
+    <text x="0" y="164">       `-.-'          `-.</text>
+    <text x="0" y="185">         ;       `       `.</text>
+    <text x="0" y="206">         :.       .        \</text>
+    <text x="0" y="227">         . \  .   :   .-'   .</text>
+    <text x="0" y="248">         '  `+.;  ;  '      :</text>
+    <text x="0" y="269">         :  '  |    ;       ;-.</text>
+    <text x="0" y="290">         ; '   : :`-:     .-`* ;</text>
+    <text x="0" y="311"><tspan class="muted">[bug]</tspan> .*' /  .*' ; .*`- +'  `*'</text>
+    <text x="0" y="332">      `*-*   `*-*  `*-*'</text>
+  </g>
+  <g transform="translate(64 0)">
+    <text x="0" y="368" class="label">kxnar<tspan fill="#f4decd">@</tspan>github</text>
+    <text x="0" y="388" class="muted">------------</text>
+    <text y="421"><tspan class="label">system</tspan><tspan x="126">Arch Linux</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" width="400" height="216" viewBox="0 0 400 216">
+  <style>
+    text { font: 19px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #f4decd; }
+    .label { fill: #ef934d; font-weight: bold; }
+  </style>
+  <rect width="100%" height="100%" fill="#0f0f0f"/>
+  <g transform="translate(64 0)">
+    <text y="24"><tspan class="label">wm</tspan><tspan x="126">Hyprland</tspan></text>
+    <text y="56"><tspan class="label">terminal</tspan><tspan x="126">foot</tspan></text>
+    <text y="88"><tspan class="label">shell</tspan><tspan x="126">zsh</tspan></text>
+    <text y="120"><tspan class="label">browser</tspan><tspan x="126">LibreWolf</tspan></text>
+    <text y="152"><tspan class="label">theme</tspan><tspan x="126">Caelus</tspan></text>
+    <g transform="translate(0 180)">
+      <rect x="0" width="34" height="5" fill="#f16e65"/>
+      <rect x="34" width="34" height="5" fill="#ef934d"/>
+      <rect x="68" width="34" height="5" fill="#7ec97e"/>
+      <rect x="102" width="34" height="5" fill="#7ec9a3"/>
+      <rect x="136" width="34" height="5" fill="#71b4d6"/>
+      <rect x="170" width="34" height="5" fill="#e28dc6"/>
+      <rect x="204" width="34" height="5" fill="#d9cdb5"/>
+    </g>
+  </g>
+</svg>
